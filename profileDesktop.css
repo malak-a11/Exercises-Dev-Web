@@ -1,0 +1,143 @@
+:root {
+    --bg-body: #e0e0e0;
+    --bg-card: #ffffff;
+    --font-size-principale-title: 18px;
+    --font-size-second-title: 15px;
+    --font-size-subtitle-title: 13px;
+    --border-radius-button: 10px;
+    --font-size-button: 16px;
+    --font-weight-enligne: 600;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--bg-body);
+}
+
+card {
+    display: block;
+    background-color: var(--bg-card);
+    width: 400px;
+    padding: 25px 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    height: 500px;
+    position: relative;
+}
+
+.enligne-button {
+    background-color: rgb(216, 238, 216);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: var(--font-size-button);
+    font-weight: var(--font-weight-enligne);
+    text-transform: capitalize;
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    color: green;
+    border: 1px solid green;
+}
+.enligne-button::before {
+    content: "°";
+    position: absolute;
+    left: 10px;
+    bottom: 15px;
+    font-weight: px;
+    background-color: green;
+    border-radius: 50%;
+    height: 8px;
+}
+
+.profile-hero {
+    margin-bottom: 10px;
+}
+
+.profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+    margin-top: 50px;
+    border: 3px solid black;
+}
+
+
+.principale-title {
+    font-size: var(--font-size-principale-title);
+    color: black;
+    margin-bottom: 15px;
+}
+
+.second-title {
+    font-size: var(--font-size-second-title);
+    color: rgb(85, 80, 225);
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: var(--font-size-subtitle-title);
+    color: grey;
+    margin-bottom: 15px;
+}
+
+
+.statistique-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.title {
+    font-size: 20px;
+    color: rgb(19, 15, 15);
+    font-weight: bold;
+}
+
+
+section.buttons-hero {
+    display: flex;
+    gap: 2vh;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+section.buttons-hero button {
+    padding: 10px 20px;
+    border-radius: var(--border-radius-button);
+    font-size: var(--font-size-button);
+    text-transform: capitalize;
+    cursor: pointer;
+    width: 200px;
+
+
+}
+
+.principale-button {
+    background-color: rgb(115, 115, 228);
+    color: white;
+
+
+}
+
+.second-button {
+    background-color: white;
+    color: black;
+}
